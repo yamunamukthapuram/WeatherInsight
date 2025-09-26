@@ -1,0 +1,180 @@
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  margin: 0;
+  background: #fdfaf6; /* soft cream background */
+  transition: background 0.4s ease, color 0.4s ease;
+  color: #333;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 25px;
+  background: #f5f0e6; /* light cream beige */
+  border-bottom: 2px solid #e0d8c8;
+  color: #444;
+  font-weight: bold;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+header button {
+  background: #e2d8c2; /* beige pastel button */
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  color: #333;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+header button:hover {
+  background: #d6c7a1; /* slightly darker beige */
+  color: white;
+}
+
+main {
+  padding: 20px;
+}
+
+.controls {
+  margin-bottom: 20px;
+}
+
+.controls input, 
+.controls button {
+  margin: 5px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+.controls input {
+  background: #fefcf8; /* soft cream input */
+}
+
+.controls button {
+  background: #d8cbb7; /* pastel beige */
+  border: none;
+  color: #333;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.controls button:hover {
+  background: #cbbf9f; /* slightly deeper beige */
+  color: white;
+}
+
+.weather-info {
+  background: #fffdf5; /* cream card */
+  padding: 18px;
+  border-radius: 14px;
+  margin-bottom: 20px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.forecast {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.forecast-day {
+  background: #f7f2e6; /* pastel beige card */
+  padding: 12px;
+  margin: 8px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  width: 110px;
+}
+
+#recent-searches {
+  margin-top: 10px;
+}
+
+.recent-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f6eedc; /* light cream yellow */
+  margin: 5px 0;
+  padding: 8px;
+  border-radius: 8px;
+  transition: 0.3s ease;
+}
+
+.recent-item:hover {
+  background: #f1e4c9; /* slightly deeper cream */
+}
+
+.recent-item .city-name {
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.recent-item .delete-btn {
+  background: transparent;
+  border: none;
+  color: #b85c38; /* muted red */
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.dark {
+  background: linear-gradient(135deg, #232526, #414345); /* muted dark */
+  color: #eee;
+}
+
+.dark header {
+  background: #2c2c2c;
+  border-bottom: 2px solid #444;
+  color: #eee;
+}
+
+.dark .controls button {
+  background: #444;
+  color: #eee;
+}
+
+.dark .controls button:hover {
+  background: #666;
+}
+
+.dark .weather-info {
+  background: #333;
+  color: #eee;
+}
+
+.dark .forecast-day {
+  background: #444;
+  color: #eee;
+}
+
+.dark .recent-item {
+  background: #555;
+  color: #eee;
+}
+
+.dark .recent-item:hover {
+  background: #666;
+}
+
+.loader {
+  display: none;
+  margin: 20px auto;
+  border: 5px solid #f3f3f3;
+  border-top: 5px solid #d8cbb7; /* beige pastel loader */
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
